@@ -1,5 +1,5 @@
 # Typing SVG
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4000&pause=500&color=00FF00&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Nikos+👋)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4000&pause=500&color=800080&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Dimitra+👋)
 
 ---
 
