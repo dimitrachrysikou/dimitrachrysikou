@@ -1,16 +1,38 @@
-## Hi there 👋
+# Typing SVG
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4000&pause=500&color=00FF00&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Nikos+👋)
 
-<!--
-**dimitrachrysikou/dimitrachrysikou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack & Tools
+Java • C • SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌟 Featured Projects
+
+### StarWarsMazeGame
+Maze game in C with a Star Wars theme.  
+👉 [See the project on GitHub](https://github.com/dimitrachrysikou/Star-Wars-Game-C-)
+
+### BillionairesListManager
+This C program allows you to manage a list of billionaires. You can add, search, delete, and view records, as well as save and load data from `.txt` files. The program supports searches by name, country, activity, birth date, birth time, and net worth.  
+👉 [See the project on GitHub](https://github.com/dimitrachrysikou/Billionaires-List-Manager)
+
+### A-Star-Algorithm-C-
+Implementation of the A* (A-Star) pathfinding algorithm.
+👉 [See the project on GitHub](https://github.com/dimitrachrysikou/A-Star-Algorithm-C-)
+
+### CSV-to-Binary-Students-Java-
+A Java program to read student data from a CSV file and store it in a binary file.
+👉 [See the project on GitHub](https://github.com/dimitrachrysikou/CSV-to-Binary-Students-Java-)
+
+---
+
+## 📫 Connect with Me
+[LinkedIn](https://www.linkedin.com/in/dimitra-chrysikou-a18782310/) 
+[GitHub](https://github.com/dimitrachrysikou)
+
+---
+
+## ⚡ Fun Fact
+I constantly challenge myself to improve my coding skills through personal projects! 💻🔥
