@@ -4,7 +4,7 @@
 ---
 
 ## 🛠️ Tech Stack & Tools
-HTML/CSS • Java • C • SQL
+HTML/CSS • Java • C • SQL • PHP • Python
 
 ---
 
