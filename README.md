@@ -29,7 +29,6 @@ A Java program to read student data from a CSV file and store it in a binary fil
 ---
 
 ## 📫 Connect with Me
-## 📫 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dimitra-chrysikou-a18782310/) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dimitrachrysikou) [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:dimitra.chrisikou@outlook.com)
 ---
 
